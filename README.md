@@ -64,3 +64,6 @@ pytest -q
 - **Ante настраиваемое**, по умолчанию 0.
 - HH для трекеров пишется в **PokerStars-like** формате (EN), **Hero = ChatGPT**.
 
+## License
+
+MIT (см. `LICENSE`).
