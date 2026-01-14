@@ -1,0 +1,13 @@
+services:
+  ai_poker:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Optional: set in your shell or a local .env file (not committed)
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_BASE_URL: ${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}
+      MODEL_PROFILE: ${MODEL_PROFILE:-test}
+    volumes:
+      - ./logs:/app/logs
+    restart: unless-stopped

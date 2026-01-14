@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+
+logs/
+*.log
+
+backend/.env
+
+node_modules/
+dist/
+.DS_Store

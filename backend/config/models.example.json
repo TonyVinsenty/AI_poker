@@ -1,0 +1,21 @@
+{
+  "profiles": {
+    "test": [
+      { "model_id": "openai/gpt-4o-mini", "display_name": "ChatGPT" },
+      { "model_id": "google/gemini-2.0-flash", "display_name": "Gemini" },
+      { "model_id": "anthropic/claude-3.5-haiku", "display_name": "Claude" },
+      { "model_id": "x-ai/grok-2-mini", "display_name": "Grok" },
+      { "model_id": "deepseek/deepseek-chat", "display_name": "Deepseek" },
+      { "model_id": "meta-llama/llama-3.1-70b-instruct", "display_name": "GigaChat" }
+    ],
+    "prod": [
+      { "model_id": "openai/gpt-4o", "display_name": "ChatGPT" },
+      { "model_id": "google/gemini-2.0-pro", "display_name": "Gemini" },
+      { "model_id": "anthropic/claude-3.5-sonnet", "display_name": "Claude" },
+      { "model_id": "x-ai/grok-2", "display_name": "Grok" },
+      { "model_id": "deepseek/deepseek-chat", "display_name": "Deepseek" },
+      { "model_id": "meta-llama/llama-3.1-405b-instruct", "display_name": "GigaChat" }
+    ]
+  }
+}
+

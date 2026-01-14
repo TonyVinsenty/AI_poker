@@ -1,0 +1,21 @@
+{
+  "profiles": {
+    "test": [
+      { "model_id": "xiaomi/mimo-v2-flash:free", "display_name": "Xiaomi (free)" },
+      { "model_id": "mistralai/mistral-nemo:free", "display_name": "Mistral Nemo (free)" },
+      { "model_id": "meta-llama/llama-3.1-8b-instruct:free", "display_name": "Llama 3.1 8B (free)" },
+      { "model_id": "google/gemini-2.0-flash-exp:free", "display_name": "Gemini 2.0 Flash (free)" },
+      { "model_id": "deepseek/deepseek-r1:free", "display_name": "DeepSeek R1 (free)" },
+      { "model_id": "mistralai/mistral-nemo:free", "display_name": "Mistral Nemo #2 (free)" }
+    ],
+    "prod": [
+      { "model_id": "openai/gpt-4o-mini", "display_name": "ChatGPT" },
+      { "model_id": "google/gemini-2.0-flash-lite-001", "display_name": "Gemini" },
+      { "model_id": "anthropic/claude-3.5-haiku", "display_name": "Claude" },
+      { "model_id": "x-ai/grok-4.1-fast", "display_name": "Grok" },
+      { "model_id": "deepseek/deepseek-chat-v3-0324", "display_name": "Deepseek" },
+      { "model_id": "meta-llama/llama-3.1-70b-instruct", "display_name": "Llama" }
+    ]
+  }
+}
+
